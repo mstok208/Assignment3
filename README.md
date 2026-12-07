@@ -1,2 +1,2 @@
 # Assignment 3
-Megan Ali, Manmeet
+Megan, Ali, Manmeet
