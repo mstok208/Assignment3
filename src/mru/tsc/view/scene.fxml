@@ -8,41 +8,42 @@
 <?import javafx.scene.control.MenuBar?>
 <?import javafx.scene.control.MenuItem?>
 <?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.layout.BorderPane?>
 <?import javafx.scene.text.Font?>
 
-<BorderPane xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mru.tsc.controller.StoreManager">
-   <top>
-      <AnchorPane prefHeight="200.0" prefWidth="259.0" BorderPane.alignment="CENTER">
+<BorderPane prefHeight="321.0" prefWidth="473.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="mru.tsc.controller.StoreManager">
+   <bottom>
+      <AnchorPane prefHeight="333.0" prefWidth="485.0" BorderPane.alignment="CENTER">
          <children>
-            <ListView fx:id="lvView" layoutX="168.0" layoutY="64.0" prefHeight="68.0" prefWidth="80.0" />
-            <Label fx:id="lblSearchInv" layoutX="10.0" layoutY="57.0" prefHeight="14.0" prefWidth="54.0" text="Search Inventory:">
+            <ListView fx:id="lvView" layoutX="265.0" layoutY="74.0" prefHeight="169.0" prefWidth="192.0" />
+            <Label fx:id="lblSearchInv" layoutX="19.0" layoutY="74.0" prefHeight="15.0" prefWidth="108.0" text="Search Inventory:">
                <font>
-                  <Font size="7.0" />
+                  <Font name="System Bold" size="14.0" />
                </font>
             </Label>
-            <ButtonBar layoutX="13.0" layoutY="36.0" prefHeight="9.0" prefWidth="154.0">
+            <ButtonBar fx:id="btnbar" layoutX="6.0" layoutY="104.0" prefHeight="0.0" prefWidth="117.0">
                <buttons>
-                  <RadioButton mnemonicParsing="false" text="Serial Number">
+                  <RadioButton fx:id="btnbarSN" minWidth="-Infinity" mnemonicParsing="false" prefHeight="12.0" text="Serial Number" textOverrun="CLIP">
                      <font>
                         <Font size="9.0" />
                      </font>
                   </RadioButton>
-                  <RadioButton layoutX="20.0" layoutY="10.0" minWidth="48.0" mnemonicParsing="false" prefHeight="12.0" text="Name">
+                  <RadioButton fx:id="btnbarType" layoutX="131.0" layoutY="10.0" minWidth="20.0" mnemonicParsing="false" prefHeight="12.0" text="Type" textOverrun="CLIP">
                      <font>
                         <Font size="9.0" />
                      </font>
                   </RadioButton>
-                  <RadioButton layoutX="131.0" layoutY="10.0" minWidth="47.0" mnemonicParsing="false" prefHeight="12.0" text="Tyoe">
+                  <RadioButton fx:id="btnbarName" layoutX="20.0" layoutY="10.0" minWidth="42.0" mnemonicParsing="false" prefHeight="12.0" prefWidth="98.0" text="Name" textOverrun="CLIP">
                      <font>
-                        <Font size="9.0" />
+                        <Font name="Apple Braille" size="9.0" />
                      </font>
                   </RadioButton>
                </buttons>
             </ButtonBar>
-            <Button fx:id="btnSearch" layoutX="181.0" layoutY="147.0" mnemonicParsing="false" onAction="#btnHandler" text="Search" />
-            <MenuBar fx:id="menuNav" layoutX="1.0" layoutY="4.0" prefHeight="28.0" prefWidth="148.0">
+            <Button fx:id="btnSearch" layoutX="117.0" layoutY="247.0" mnemonicParsing="false" onAction="#btnHandler" text="Search" />
+            <MenuBar fx:id="menuNav" layoutX="1.0" layoutY="4.0" prefHeight="28.0" prefWidth="165.0">
               <menus>
                 <Menu mnemonicParsing="false" text="Home">
                   <items>
@@ -61,7 +62,33 @@
                 </Menu>
               </menus>
             </MenuBar>
+            <Label fx:id="lblToyStoreComp" layoutX="175.0" layoutY="39.0" prefHeight="17.0" prefWidth="128.0" text="Toy Store Company" textAlignment="CENTER" textFill="#3545a1">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Label>
+            <ButtonBar layoutX="69.0" layoutY="93.0" />
+            <Label fx:id="lblSN" layoutX="22.0" layoutY="137.0" prefHeight="15.0" prefWidth="108.0" text="Serial Number:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblName" layoutX="22.0" layoutY="161.0" prefHeight="15.0" prefWidth="108.0" text="Name:" textAlignment="RIGHT">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblType" layoutX="20.0" layoutY="190.0" prefHeight="15.0" prefWidth="108.0" text="Serial Number:">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <TextField layoutX="118.0" layoutY="204.0" prefHeight="26.0" prefWidth="125.0" />
+            <TextField layoutX="117.0" layoutY="167.0" prefHeight="26.0" prefWidth="125.0" />
+            <TextField fx:id="txtfield" layoutX="115.0" layoutY="134.0" prefHeight="13.0" prefWidth="125.0" />
+            <Button fx:id="btnClear" layoutX="197.0" layoutY="247.0" mnemonicParsing="false" onAction="#btnHandler" text="Clear" />
+            <Button fx:id="btnBuy" layoutX="405.0" layoutY="247.0" mnemonicParsing="false" onAction="#btnHandler" text="Buy" />
          </children>
       </AnchorPane>
-   </top>
+   </bottom>
 </BorderPane>
