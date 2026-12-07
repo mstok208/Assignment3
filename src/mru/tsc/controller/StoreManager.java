@@ -11,9 +11,11 @@ import javafx.collections.ObservableList;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
+import javafx.scene.control.ButtonBar;
 import javafx.scene.control.Label;
 import javafx.scene.control.ListView;
 import javafx.scene.control.MenuBar;
+import javafx.scene.control.RadioButton;
 
 
 import mru.tsc.exceptions.InvalidPlayerCountException;
@@ -26,11 +28,6 @@ import mru.tsc.model.Figure;
 import mru.tsc.view.AppMenu;
 
 public class StoreManager {
-<<<<<<< HEAD
-//⭐⭐⭐TEST
-=======
->>>>>>> a5dcc0907a7778226adaeb5a1efdbef3f94e5beb
-	
 	private final String FILE_PATH = "res/toys.txt";
 	private ArrayList<Toy> toys;
 	private AppMenu appMenu;
@@ -60,6 +57,36 @@ public class StoreManager {
     @FXML
     private MenuBar menuNav;
 	
+    @FXML
+    private Button btnBuy;
+
+    @FXML
+    private Button btnClear;
+
+    @FXML
+    private ButtonBar btnbar;
+
+    @FXML
+    private RadioButton btnbarName;
+
+    @FXML
+    private RadioButton btnbarSN;
+
+    @FXML
+    private RadioButton btnbarType;
+
+    @FXML
+    private Label lblName;
+
+    @FXML
+    private Label lblSN;
+
+    @FXML
+    private Label lblToyStoreComp;
+
+    @FXML
+    private Label lblType;
+
 	@FXML
 	void btnHandler(ActionEvent event) {
 	//	    	if event.getSource().equals(event){
