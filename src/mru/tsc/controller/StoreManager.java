@@ -26,6 +26,10 @@ import mru.tsc.model.Figure;
 import mru.tsc.view.AppMenu;
 
 public class StoreManager {
+<<<<<<< HEAD
+//⭐⭐⭐TEST
+=======
+>>>>>>> a5dcc0907a7778226adaeb5a1efdbef3f94e5beb
 	
 	private final String FILE_PATH = "res/toys.txt";
 	private ArrayList<Toy> toys;
